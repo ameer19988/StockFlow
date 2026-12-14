@@ -208,6 +208,8 @@
 - תכנון ארכיטקטורת המערכת (System Architecture).
 - בחירת תבניות העיצוב ונימוק הבחירה
   (Design Patterns).
+- הכנת תרשים מחלקות (Class Diagram).
+- השוואת חלופות התכנון (Design Alternatives).
 
   ## 5. תרשימי המערכת
 
@@ -218,5 +220,3 @@
 ## 6. סקיצה של המסך הראשי
 
 - [UI Sketch](ui-sketch.png)
-- הכנת תרשים מחלקות (Class Diagram).
-- השוואת חלופות התכנון (Design Alternatives).
