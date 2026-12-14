@@ -208,5 +208,15 @@
 - תכנון ארכיטקטורת המערכת (System Architecture).
 - בחירת תבניות העיצוב ונימוק הבחירה
   (Design Patterns).
+
+  ## 5. תרשימי המערכת
+
+- [Use Case Diagram](diagrams/use-case-diagram.png)
+- [Class Diagram](diagrams/class%20diagram.png)
+- [Sequence Diagram](diagrams/sequence-diagram.png)
+
+## 6. סקיצה של המסך הראשי
+
+- [UI Sketch](ui-sketch.png)
 - הכנת תרשים מחלקות (Class Diagram).
 - השוואת חלופות התכנון (Design Alternatives).
